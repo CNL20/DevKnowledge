@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Đặt lịch khám - Phòng khám Smile</title></head>
+<body>
+  <h1>Đặt lịch khám</h1>
+  <form id="booking">
+    <input name="fullName" placeholder="Họ và tên" required>
+    <input name="phone" placeholder="Số điện thoại" pattern="0[0-9]{9}" required>
+    <input name="dentistId" type="number" placeholder="Mã nha sĩ" required>
+    <input name="date" type="date" required>
+    <input name="time" placeholder="Khung giờ, ví dụ 09:00" required>
+    <button>Đặt lịch</button>
+  </form>
+  <p id="result"></p>
+  <script src="booking.js"></script>
+</body>
+</html>
